@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>연타 수박 게임</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap" role="application">
+    <header>
+      <h1>3초 카운트다운 → 5초 연타 게임</h1>
+    </header>
+
+    <section class="stage" id="stage">
+      <div id="statusText" class="sub">준비하세요</div>
+      <div id="bigText" class="big">3</div>
+
+      <div class="touch-area" id="touchArea" aria-label="터치 영역" tabindex="0">
+        <div id="tapCount">0</div>
+        <div class="hint" id="hint">화면을 터치하세요</div>
+        <img src="assets/watermelon.png" id="watermelon" alt="수박">
+      </div>
+
+      <div class="controls">
+        <button id="startBtn">시작</button>
+        <button id="resetBtn" class="secondary">초기화</button>
+      </div>
+
+      <div class="result" id="result">
+        <div id="finalCount">0 탭</div>
+        <div class="small" id="finalMsg">결과를 확인하세요</div>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
